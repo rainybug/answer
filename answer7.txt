@@ -1,0 +1,2 @@
+\mu^(l)=Wx+b^(l)
+\delta^(l)=f(\mu)
